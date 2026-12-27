@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "devopsresearch": {
+      "type": "http",
+      "url": "https://devopsresearch.com/mcp"
+    }
+  }
+}
